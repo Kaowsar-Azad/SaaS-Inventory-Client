@@ -460,7 +460,7 @@ export default function DuesReportPage() {
                           </td>
                           <td className="px-4 py-4 whitespace-nowrap text-right text-sm text-gray-500 sticky right-0 bg-white group-hover:bg-gray-50 z-10 shadow-[-10px_0_15px_-3px_rgba(0,0,0,0.02)]">
                             <button
-                              onClick={() => handleOpenPaymentModal(sale, "sale")}
+
                               className="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 transition-all cursor-pointer shadow-sm ml-auto"
                             >
                               {t("dues.add_payment")} <FaArrowRight className="text-[10px]" />
